@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Responsive Profile Cards</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+  <!-- HEADER -->
+  <div class="text-center py-10">
+    <h1 class="text-4xl font-bold text-blue-600">
+      Our Team
+    </h1>
+
+    <p class="text-gray-600 mt-2">
+      Meet our amazing developers
+    </p>
+  </div>
+
+  <!-- CARDS CONTAINER -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 px-6 pb-10">
+
+    <!-- CARD 1 -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition">
+
+      <img
+        src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e"
+        alt=""
+        class="w-full h-60 object-cover"
+      >
+
+      <div class="p-5">
+
+        <h2 class="text-2xl font-bold">
+          John Doe
+        </h2>
+
+        <p class="text-blue-500 font-semibold mt-1">
+          Frontend Developer
+        </p>
+
+        <p class="text-gray-600 mt-3">
+          Loves creating beautiful and responsive websites using Tailwind CSS.
+        </p>
+
+        <button class="mt-5 bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-700">
+          View Profile
+        </button>
+
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition">
+
+      <img
+        src="https://images.unsplash.com/photo-1494790108377-be9c29b29330"
+        alt=""
+        class="w-full h-60 object-cover"
+      >
+
+      <div class="p-5">
+
+        <h2 class="text-2xl font-bold">
+          Sarah James
+        </h2>
+
+        <p class="text-pink-500 font-semibold mt-1">
+          UI/UX Designer
+        </p>
+
+        <p class="text-gray-600 mt-3">
+          Passionate about creating modern and user-friendly designs.
+        </p>
+
+        <button class="mt-5 bg-pink-500 text-white px-4 py-2 rounded-lg hover:bg-pink-700">
+          View Profile
+        </button>
+
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition">
+
+      <img
+        src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d"
+        alt=""
+        class="w-full h-60 object-cover"
+      >
+
+      <div class="p-5">
+
+        <h2 class="text-2xl font-bold">
+          Michael Lee
+        </h2>
+
+        <p class="text-green-500 font-semibold mt-1">
+          Backend Developer
+        </p>
+
+        <p class="text-gray-600 mt-3">
+          Enjoys building powerful APIs and scalable backend systems.
+        </p>
+
+        <button class="mt-5 bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-700">
+          View Profile
+        </button>
+
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

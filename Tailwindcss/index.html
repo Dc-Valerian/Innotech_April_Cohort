@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- text ,color -->
+    <h1 class="text-4xl text-[purple]">
+      Welcome to Tailwind CSS! This is a simple example of how to use Tailwind's
+      utility classes to style your HTML elements. You can customize the styles
+      by adding more classes or creating your own custom styles. Happy coding!
+    </h1>
+
+    <div class="bg-red-400 p-5 m-5 text-white">Box</div>
+    <!-- width and height -->
+    <div class="w-1/2 h-40 bg-blue-500"></div>
+    <!-- flex -->
+    <div class="flex gap-4 my-4">
+      <div class="bg-red-500 p-5">1</div>
+      <div class="bg-black text-white p-5">2</div>
+    </div>
+    <!-- button -->
+    <button
+      class="bg-blue-500 p-3 text-white rounded-2xl cursor-pointer hover:bg-yellow-300 hover:text-red-500"
+    >
+      Click Me
+    </button>
+
+    <!-- GRID -->
+    <div class="grid grid-col-3 gap-3">
+      <div class="p-5 bg-red-500">1</div>
+      <div class="p-5 bg-green-500">2</div>
+      <div class="p-5 bg-blue-500">3</div>
+    </div>
+
+
+    <h1 class="text-xl md:text-4xl">Responsive text</h1>
+  </body>
+</html>
